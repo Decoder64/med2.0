@@ -12,10 +12,10 @@ tags:
   - tema/tecnicas
   - nivel/introdutorio
 prerrequisitos:
-  - "[[06_Medidas_Morfologia_Dimensoes]]"
+  - "[06_Medidas_Morfologia_Dimensoes](06_Medidas_Morfologia_Dimensoes.md)"
 relacionados:
-  - "[[05_Procarioto_vs_Eucarioto]]"
-  - "[[08_Perguntas_Autoavaliacao]]"
+  - "[05_Procarioto_vs_Eucarioto](05_Procarioto_vs_Eucarioto.md)"
+  - "[08_Perguntas_Autoavaliacao](08_Perguntas_Autoavaliacao.md)"
 fontes:
   - "PDF Aula1_Unidade1_Nivelação_Biologia_2027, p. 9; McKee Cap. 2 & De Robertis"
 ---
@@ -35,7 +35,7 @@ fontes:
 - **Vantagem:** permite estudar células vivas ou tecidos corados.
 
 > [!info] Conexão
-> O limite de 0,2 µm explica por que bactérias (1–5 µm) são visíveis, mas vírus (20–200 nm) não são. Ver [[06_Medidas_Morfologia_Dimensoes#Dimensões de referência em medicina|dimensões de referência]].
+> O limite de 0,2 µm explica por que bactérias (1–5 µm) são visíveis, mas vírus (20–200 nm) não são. Ver [](06_Medidas_Morfologia_Dimensoes.md#Dimensões%20de%20referência%20em%20medicina|dimensões%20de%20referência).
 
 ## Microscopia eletrônica
 
@@ -57,6 +57,6 @@ fontes:
 
 ## Conexões
 
-- Comparar células → [[05_Procarioto_vs_Eucarioto#Comparação rápida]].
-- Escalas → [[06_Medidas_Morfologia_Dimensoes#Ramos da morfologia]].
-- Testar → [[08_Perguntas_Autoavaliacao]].
+- Comparar células → [](05_Procarioto_vs_Eucarioto.md#Comparação%20rápida).
+- Escalas → [](06_Medidas_Morfologia_Dimensoes.md#Ramos%20da%20morfologia).
+- Testar → [08_Perguntas_Autoavaliacao](08_Perguntas_Autoavaliacao.md).

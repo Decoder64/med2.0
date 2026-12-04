@@ -10,11 +10,11 @@ tags:
   - tipo/indice
   - nivel/introdutorio
 prerrequisitos:
-  - "[[01_Indice_Aula1_Unidade1]]"
+  - "[01_Indice_Aula1_Unidade1](../Aula%201/01_Indice_Aula1_Unidade1.md)"
 relacionados:
-  - "[[02_Bioelementos_Biomoleculas]]"
-  - "[[03_Agua_Estrutura_Interacoes]]"
-  - "[[07_Carboidratos_Definicao_Classificacao]]"
+  - "[02_Bioelementos_Biomoleculas](02_Bioelementos_Biomoleculas.md)"
+  - "[03_Agua_Estrutura_Interacoes](03_Agua_Estrutura_Interacoes.md)"
+  - "[07_Carboidratos_Definicao_Classificacao](07_Carboidratos_Definicao_Classificacao.md)"
 fontes:
   - "PDF Clase2_Unidad2_Agua_y_Carbohidratos_2027, pp. 1–13"
 ---
@@ -29,27 +29,27 @@ fontes:
 
 | Ordem | Tema | Arquivo |
 |---|---|---|
-| 1 | Bioelementos e Biomoléculas | [[02_Bioelementos_Biomoleculas]] |
-| 2 | Água: Estrutura e Interações | [[03_Agua_Estrutura_Interacoes]] |
-| 3 | Água: Propriedades e Funções | [[04_Agua_Propriedades_Funcoes]] |
-| 4 | pH e Sistemas Tampão | [[05_pH_Tampoes]] |
-| 5 | Compartimentos Corporais e Balanço Hídrico | [[06_Compartimentos_Balanco_Hidrico]] |
-| 6 | Carboidratos: Definição e Classificação | [[07_Carboidratos_Definicao_Classificacao]] |
-| 7 | Monossacarídeos: Isomeria e Ciclização | [[08_Monossacarideos_Isomeria]] |
-| 8 | Dissacarídeos e Ligação Glicosídica | [[09_Dissacarideos_Ligacao_Glicosidica]] |
-| 9 | Polissacarídeos e Glicoconjugados | [[10_Polissacarideos_Glicoconjugados]] |
-| 10 | Autoavaliação | [[11_Perguntas_Autoavaliacao]] |
-| 11 | Bibliografia e TP 2 | [[12_Bibliografia_TP2]] |
+| 1 | Bioelementos e Biomoléculas | [02_Bioelementos_Biomoleculas](02_Bioelementos_Biomoleculas.md) |
+| 2 | Água: Estrutura e Interações | [03_Agua_Estrutura_Interacoes](03_Agua_Estrutura_Interacoes.md) |
+| 3 | Água: Propriedades e Funções | [04_Agua_Propriedades_Funcoes](04_Agua_Propriedades_Funcoes.md) |
+| 4 | pH e Sistemas Tampão | [05_pH_Tampoes](05_pH_Tampoes.md) |
+| 5 | Compartimentos Corporais e Balanço Hídrico | [06_Compartimentos_Balanco_Hidrico](06_Compartimentos_Balanco_Hidrico.md) |
+| 6 | Carboidratos: Definição e Classificação | [07_Carboidratos_Definicao_Classificacao](07_Carboidratos_Definicao_Classificacao.md) |
+| 7 | Monossacarídeos: Isomeria e Ciclização | [08_Monossacarideos_Isomeria](08_Monossacarideos_Isomeria.md) |
+| 8 | Dissacarídeos e Ligação Glicosídica | [09_Dissacarideos_Ligacao_Glicosidica](09_Dissacarideos_Ligacao_Glicosidica.md) |
+| 9 | Polissacarídeos e Glicoconjugados | [10_Polissacarideos_Glicoconjugados](10_Polissacarideos_Glicoconjugados.md) |
+| 10 | Autoavaliação | [11_Perguntas_Autoavaliacao](11_Perguntas_Autoavaliacao.md) |
+| 11 | Bibliografia e TP 2 | [12_Bibliografia_TP2](12_Bibliografia_TP2) |
 
 ## Checklist
 
-- [ ] Ler [[02_Bioelementos_Biomoleculas]]
-- [ ] Dominar [[03_Agua_Estrutura_Interacoes]]
-- [ ] Entender as funções da água em [[04_Agua_Propriedades_Funcoes]]
-- [ ] Compreender os tampões em [[05_pH_Tampoes]]
-- [ ] Estudar os compartimentos em [[06_Compartimentos_Balanco_Hidrico]]
-- [ ] Classificar os carboidratos em [[07_Carboidratos_Definicao_Classificacao]]
-- [ ] Diferenciar aldoses e cetoses em [[08_Monossacarideos_Isomeria]]
-- [ ] Memorizar os dissacarídeos em [[09_Dissacarideos_Ligacao_Glicosidica]]
-- [ ] Conhecer os polissacarídeos em [[10_Polissacarideos_Glicoconjugados]]
-- [ ] Responder [[11_Perguntas_Autoavaliacao]]
+- [ ] Ler [02_Bioelementos_Biomoleculas](02_Bioelementos_Biomoleculas.md)
+- [ ] Dominar [03_Agua_Estrutura_Interacoes](03_Agua_Estrutura_Interacoes.md)
+- [ ] Entender as funções da água em [04_Agua_Propriedades_Funcoes](04_Agua_Propriedades_Funcoes.md)
+- [ ] Compreender os tampões em [05_pH_Tampoes](05_pH_Tampoes.md)
+- [ ] Estudar os compartimentos em [06_Compartimentos_Balanco_Hidrico](06_Compartimentos_Balanco_Hidrico.md)
+- [ ] Classificar os carboidratos em [07_Carboidratos_Definicao_Classificacao](07_Carboidratos_Definicao_Classificacao.md)
+- [ ] Diferenciar aldoses e cetoses em [08_Monossacarideos_Isomeria](08_Monossacarideos_Isomeria.md)
+- [ ] Memorizar os dissacarídeos em [09_Dissacarideos_Ligacao_Glicosidica](09_Dissacarideos_Ligacao_Glicosidica.md)
+- [ ] Conhecer os polissacarídeos em [10_Polissacarideos_Glicoconjugados](10_Polissacarideos_Glicoconjugados.md)
+- [ ] Responder [11_Perguntas_Autoavaliacao](11_Perguntas_Autoavaliacao.md)

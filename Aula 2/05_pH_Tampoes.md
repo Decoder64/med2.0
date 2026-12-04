@@ -12,9 +12,9 @@ tags:
   - tema/tampoes
   - nivel/introdutorio
 prerrequisitos:
-  - "[[03_Agua_Estrutura_Interacoes]]"
+  - "[03_Agua_Estrutura_Interacoes](03_Agua_Estrutura_Interacoes.md)"
 relacionados:
-  - "[[06_Compartimentos_Balanco_Hidrico]]"
+  - "[06_Compartimentos_Balanco_Hidrico](06_Compartimentos_Balanco_Hidrico.md)"
 fontes:
   - "PDF Clase2_Unidad2, p. 5"
 ---
@@ -33,7 +33,7 @@ fontes:
 - **Faixa fisiológica em Medicina:** O pH do sangue arterial humano é estritamente mantido entre **7,35 e 7,45** (acidemia < 7,35; alcalemia > 7,45).
 
 > [!info] Conexão
-> Lembra do [[03_Biomoleculas_Metabolismo_Homeostase#Metabolismo e homeostase|pH sanguíneo]] da Aula 1? Aqui vemos a base química de por que ele é crucial.
+> Lembra do [](../Aula%201/03_Biomoleculas_Metabolismo_Homeostase.md#Metabolismo%20e%20homeostase|pH%20sanguíneo) da Aula 1? Aqui vemos a base química de por que ele é crucial.
 
 ## Sistemas Tampão (Buffer) no Corpo Humano
 

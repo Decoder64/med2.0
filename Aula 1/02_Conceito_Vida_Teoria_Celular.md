@@ -14,11 +14,11 @@ tags:
   - nivel/introdutorio
 prerrequisitos: []
 relacionados:
-  - "[[01_Indice_Aula1_Unidade1]]"
-  - "[[03_Biomoleculas_Metabolismo_Homeostase]]"
-  - "[[04_Niveis_Organizacao_Biologica]]"
-  - "[[05_Procarioto_vs_Eucarioto]]"
-  - "[[07_Ferramentas_Estudo_Celular]]"
+  - "[01_Indice_Aula1_Unidade1](01_Indice_Aula1_Unidade1.md)"
+  - "[03_Biomoleculas_Metabolismo_Homeostase](03_Biomoleculas_Metabolismo_Homeostase.md)"
+  - "[04_Niveis_Organizacao_Biologica](04_Niveis_Organizacao_Biologica.md)"
+  - "[05_Procarioto_vs_Eucarioto](05_Procarioto_vs_Eucarioto.md)"
+  - "[07_Ferramentas_Estudo_Celular](07_Ferramentas_Estudo_Celular.md)"
 fontes:
   - "PDF Aula1_Unidade1_Nivelação_Biologia_2027, pp. 2–3"
 ---
@@ -42,7 +42,7 @@ A vida não é definida por uma "substância mágica", mas por um conjunto de **
 | **Bioquímica como linguagem** | Todos os seres vivos compartilham as mesmas classes de biomoléculas e rotas metabólicas centrais. |
 
 > [!info] Conexão
-> Essa definição conecta diretamente com [[03_Biomoleculas_Metabolismo_Homeostase#Bioelementos primários|bioelementos]] e [[03_Biomoleculas_Metabolismo_Homeostase#Metabolismo e homeostase|metabolismo/homeostase]]: a vida é uma propriedade do **sistema organizado**, não de uma peça isolada.
+> Essa definição conecta diretamente com [](03_Biomoleculas_Metabolismo_Homeostase.md#Bioelementos%20primários|bioelementos) e [](03_Biomoleculas_Metabolismo_Homeostase.md#Metabolismo%20e%20homeostase|metabolismo/homeostase): a vida é uma propriedade do **sistema organizado**, não de uma peça isolada.
 
 ## Os três postulados da teoria celular
 
@@ -51,7 +51,7 @@ A vida não é definida por uma "substância mágica", mas por um conjunto de **
 3. **Unidade de origem (Virchow)** — Toda célula provém de outra célula preexistente: *"Omnis cellula e cellula"*.
 
 > [!info] Relevância clínica
-> Toda patologia humana tem, em última instância, uma base de alteração **molecular e celular**. Isso conecta a teoria celular com [[04_Niveis_Organizacao_Biologica|níveis de organização]] e com [[05_Procarioto_vs_Eucarioto|diferenças celulares usadas como alvo terapêutico]].
+> Toda patologia humana tem, em última instância, uma base de alteração **molecular e celular**. Isso conecta a teoria celular com [níveis de organização](04_Niveis_Organizacao_Biologica.md) e com [diferenças celulares usadas como alvo terapêutico](05_Procarioto_vs_Eucarioto.md).
 
 > [!question] Pense e responda?
 > Um vírus cumpre os postulados da teoria celular?
@@ -62,14 +62,14 @@ A vida não é definida por uma "substância mágica", mas por um conjunto de **
 
 | Pilar | Ideia-chave | Link |
 |---|---|---|
-| **1. Complexa e dinâmica** | Bioelementos primários + milhares de reações enzimáticas simultâneas. | [[03_Biomoleculas_Metabolismo_Homeostase#Bioelementos primários]] |
-| **2. Organizada e autossustentável** | Hierarquia atômica → sistemas; metabolismo + homeostase. | [[03_Biomoleculas_Metabolismo_Homeostase#Metabolismo e homeostase]] |
-| **3. Natureza celular** | A célula é a unidade básica, delimitada por membrana plasmática seletiva. | [[05_Procarioto_vs_Eucarioto]] |
-| **4. Baseada em informação** | DNA → RNA → proteínas. | [[03_Biomoleculas_Metabolismo_Homeostase#Transferência de informação]] |
-| **5. Adaptação e evolução** | Mutação gera variabilidade; seleção natural favorece os adaptados. | [[02_Conceito_Vida_Teoria_Celular#Os três postulados da teoria celular]] |
+| **1. Complexa e dinâmica** | Bioelementos primários + milhares de reações enzimáticas simultâneas. | [](03_Biomoleculas_Metabolismo_Homeostase.md#Bioelementos%20primários) |
+| **2. Organizada e autossustentável** | Hierarquia atômica → sistemas; metabolismo + homeostase. | [](03_Biomoleculas_Metabolismo_Homeostase.md#Metabolismo%20e%20homeostase) |
+| **3. Natureza celular** | A célula é a unidade básica, delimitada por membrana plasmática seletiva. | [05_Procarioto_vs_Eucarioto](05_Procarioto_vs_Eucarioto.md) |
+| **4. Baseada em informação** | DNA → RNA → proteínas. | [](03_Biomoleculas_Metabolismo_Homeostase.md#Transferência%20de%20informação) |
+| **5. Adaptação e evolução** | Mutação gera variabilidade; seleção natural favorece os adaptados. | [](.md#Os%20três%20postulados%20da%20teoria%20celular) |
 
 ## Conexões
 
-- A célula como unidade → [[04_Niveis_Organizacao_Biologica#Tabela de níveis|nível celular e tecidual]].
-- Comparação de células → [[05_Procarioto_vs_Eucarioto#Comparação rápida|procarioto vs. eucarioto]].
-- Como observar células → [[07_Ferramentas_Estudo_Celular#Microscopia óptica|microscopia óptica]].
+- A célula como unidade → [](04_Niveis_Organizacao_Biologica.md#Tabela%20de%20níveis|nível%20celular%20e%20tecidual).
+- Comparação de células → [](05_Procarioto_vs_Eucarioto.md#Comparação%20rápida|procarioto%20vs.%20eucarioto).
+- Como observar células → [](07_Ferramentas_Estudo_Celular.md#Microscopia%20óptica|microscopia%20óptica).

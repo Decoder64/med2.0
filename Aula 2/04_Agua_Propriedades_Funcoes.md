@@ -8,10 +8,10 @@ tags:
   - tema/agua
   - nivel/introdutorio
 prerrequisitos:
-  - "[[03_Agua_Estrutura_Interacoes]]"
+  - "[03_Agua_Estrutura_Interacoes](03_Agua_Estrutura_Interacoes.md)"
 relacionados:
-  - "[[05_pH_Tampoes]]"
-  - "[[06_Compartimentos_Balanco_Hidrico]]"
+  - "[05_pH_Tampoes](05_pH_Tampoes.md)"
+  - "[06_Compartimentos_Balanco_Hidrico](06_Compartimentos_Balanco_Hidrico.md)"
 fontes:
   - "PDF Clase2_Unidad2, p. 4; McKee Cap. 3"
 ---

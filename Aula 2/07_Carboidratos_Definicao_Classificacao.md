@@ -11,10 +11,10 @@ tags:
   - tema/carboidratos
   - nivel/introdutorio
 prerrequisitos:
-  - "[[02_Bioelementos_Biomoleculas]]"
+  - "[02_Bioelementos_Biomoleculas](02_Bioelementos_Biomoleculas.md)"
 relacionados:
-  - "[[08_Monossacarideos_Isomeria]]"
-  - "[[10_Polissacarideos_Glicoconjugados]]"
+  - "[08_Monossacarideos_Isomeria](08_Monossacarideos_Isomeria.md)"
+  - "[10_Polissacarideos_Glicoconjugados](10_Polissacarideos_Glicoconjugados.md)"
 fontes:
   - "PDF Clase2_Unidad2, pp. 7–8; McKee Cap. 7"
 ---
@@ -44,4 +44,4 @@ fontes:
 | **4. Polissacarídeos (Glicanos)** | Polímeros de alto peso molecular (> 15–20 unidades). | Amido, glicogênio, celulose. |
 
 > [!info] Conexão
-> Os polissacarídeos se dividem em **Homopolissacarídeos** (um único tipo de monômero) e **Heteropolissacarídeos** (monômeros diferentes). Ver [[10_Polissacarideos_Glicoconjugados]].
+> Os polissacarídeos se dividem em **Homopolissacarídeos** (um único tipo de monômero) e **Heteropolissacarídeos** (monômeros diferentes). Ver [10_Polissacarideos_Glicoconjugados](10_Polissacarideos_Glicoconjugados.md).

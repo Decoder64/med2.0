@@ -8,9 +8,9 @@ tags:
   - tema/dissacarideos
   - nivel/introdutorio
 prerrequisitos:
-  - "[[08_Monossacarideos_Isomeria]]"
+  - "[08_Monossacarideos_Isomeria](08_Monossacarideos_Isomeria.md)"
 relacionados:
-  - "[[10_Polissacarideos_Glicoconjugados]]"
+  - "[10_Polissacarideos_Glicoconjugados](10_Polissacarideos_Glicoconjugados.md)"
 fontes:
   - "PDF Clase2_Unidad2, p. 10"
 ---

@@ -9,9 +9,9 @@ tags:
   - tema/glicoconjugados
   - nivel/introdutorio
 prerrequisitos:
-  - "[[09_Dissacarideos_Ligacao_Glicosidica]]"
+  - "[09_Dissacarideos_Ligacao_Glicosidica](09_Dissacarideos_Ligacao_Glicosidica.md)"
 relacionados:
-  - "[[11_Perguntas_Autoavaliacao]]"
+  - "[11_Perguntas_Autoavaliacao](11_Perguntas_Autoavaliacao.md)"
 fontes:
   - "PDF Clase2_Unidad2, pp. 11–12"
 ---
@@ -47,4 +47,4 @@ fontes:
 - **Carboidratos complexos:** Polissacarídeos ramificados e fibra (cereais integrais, leguminosas). Hidrólise gradual → liberação sustentada de energia.
 
 > [!question] Atividade Moodle
-> O TP 2A sobre Água e Carboidratos está disponível hoje às 12:00 hs no Moodle (2 pontos). Ver [[12_Bibliografia_TP2]].
+> O TP 2A sobre Água e Carboidratos está disponível hoje às 12:00 hs no Moodle (2 pontos). Ver [12_Bibliografia_TP2](12_Bibliografia_TP2).

@@ -11,9 +11,9 @@ tags:
   - tema/agua
   - nivel/introdutorio
 prerrequisitos:
-  - "[[02_Bioelementos_Biomoleculas]]"
+  - "[02_Bioelementos_Biomoleculas](02_Bioelementos_Biomoleculas.md)"
 relacionados:
-  - "[[04_Agua_Propriedades_Funcoes]]"
+  - "[04_Agua_Propriedades_Funcoes](04_Agua_Propriedades_Funcoes.md)"
 fontes:
   - "PDF Clase2_Unidad2, p. 3; McKee Cap. 3"
 ---
@@ -40,4 +40,4 @@ fontes:
 - **Água livre vs. Água ligada:** 95% água livre (solvente) e 5% água ligada estruturalmente a macromoléculas.
 
 > [!info] Conexão
-> A formação de bicamadas lipídicas por moléculas anfipáticas é a base estrutural da membrana plasmática, vista em [[05_Procarioto_vs_Eucarioto#Células eucarióticas]].
+> A formação de bicamadas lipídicas por moléculas anfipáticas é a base estrutural da membrana plasmática, vista em [](../Aula%201/05_Procarioto_vs_Eucarioto.md#Células%20eucarióticas).

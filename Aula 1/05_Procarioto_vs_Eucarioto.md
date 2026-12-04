@@ -13,11 +13,11 @@ tags:
   - tema/eucarioto
   - nivel/introdutorio
 prerrequisitos:
-  - "[[02_Conceito_Vida_Teoria_Celular]]"
+  - "[02_Conceito_Vida_Teoria_Celular](02_Conceito_Vida_Teoria_Celular.md)"
 relacionados:
-  - "[[04_Niveis_Organizacao_Biologica]]"
-  - "[[06_Medidas_Morfologia_Dimensoes]]"
-  - "[[07_Ferramentas_Estudo_Celular]]"
+  - "[04_Niveis_Organizacao_Biologica](04_Niveis_Organizacao_Biologica.md)"
+  - "[06_Medidas_Morfologia_Dimensoes](06_Medidas_Morfologia_Dimensoes.md)"
+  - "[07_Ferramentas_Estudo_Celular](07_Ferramentas_Estudo_Celular.md)"
 fontes:
   - "PDF Aula1_Unidade1_Nivelação_Biologia_2027, p. 6; McKee Cap. 2"
 ---
@@ -61,6 +61,6 @@ fontes:
 
 ## Conexões
 
-- Escala → [[06_Medidas_Morfologia_Dimensoes#Dimensões de referência em medicina|dimensões de referência]].
-- Como observar → [[07_Ferramentas_Estudo_Celular#Microscopia eletrônica|microscopia eletrônica]].
-- Nível celular → [[04_Niveis_Organizacao_Biologica#Tabela de níveis|níveis de organização]].
+- Escala → [](06_Medidas_Morfologia_Dimensoes.md#Dimensões%20de%20referência%20em%20medicina|dimensões%20de%20referência).
+- Como observar → [](07_Ferramentas_Estudo_Celular.md#Microscopia%20eletrônica|microscopia%20eletrônica).
+- Nível celular → [](04_Niveis_Organizacao_Biologica.md#Tabela%20de%20níveis|níveis%20de%20organização).
