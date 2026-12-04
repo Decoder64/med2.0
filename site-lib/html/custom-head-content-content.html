@@ -1,11 +1,11 @@
-<!-- custom-head.html (injetado via selector head no plugin Export HTML) -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,0,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!-- custom-head.html (Injetado via selector: head) -->
+<link rel="preconnect" href="https://googleapis.com">
+<link rel="preconnect" href="https://gstatic.com" crossorigin>
+<link href="https://googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
 <style id="med-editorial-theme">
   /* =========================================
-     1. VARIÁVEIS E SOBRESCRITA DO OBSIDIAN
+     1. VARIÁVEIS & SOBRESCRITA DO OBSIDIAN
      ========================================= */
   :root,
   html,
@@ -38,7 +38,7 @@
     --fonte-serif: 'Newsreader', Georgia, serif;
     --fonte-mono: 'JetBrains Mono', monospace;
 
-    /* Mata as variáveis escuras nativas do Obsidian */
+    /* Mata todas as variáveis escuras nativas do Obsidian */
     --background-primary: #fcfcfd !important;
     --background-primary-alt: #f4f6f9 !important;
     --background-secondary: #f4f6f9 !important;
@@ -153,7 +153,7 @@
   }
 
   h2::before, .markdown-rendered h2::before {
-    content: '';
+    content: "";
     display: inline-block;
     width: 4px;
     height: 1.2em;
@@ -312,53 +312,20 @@
 </style>
 
 <script>
-  document.addEventListener('DOMContentLoaded', function () {
-    /* 1. Move o estilo para o final do head para prevalecer sobre o CSS do plugin */
-    const customStyle = document.getElementById('med-editorial-theme');
+  document.addEventListener("DOMContentLoaded", function() {
+    // 1. Move este <style> para o final do <head> para ganhar de qualquer CSS do plugin
+    const customStyle = document.getElementById("med-editorial-theme");
     if (customStyle) {
       document.head.appendChild(customStyle);
     }
 
-    /* 2. Força o tema claro */
-    document.body.classList.remove('theme-dark');
-    document.body.classList.add('theme-light');
+    // 2. Força o tema claro no body
+    document.body.classList.remove("theme-dark");
+    document.body.classList.add("theme-light");
 
-    /* 3. Cursor de clique nas perguntas */
-    document.querySelectorAll('.callout[data-callout="question"]').forEach(function (q) {
-      q.style.cursor = 'pointer';
-    });
-
-    /* 4. Corrige links do GitHub Pages para incluir o repositório /med2.0/ */
-    const repoPrefix = '/med2.0';
-    const githubPagesHost = 'decoder64.github.io';
-
-    document.querySelectorAll('a[href]').forEach(function (link) {
-      const originalHref = link.getAttribute('href');
-      if (!originalHref) return;
-
-      try {
-        const url = new URL(originalHref, window.location.href);
-
-        // Corrige somente URLs do domínio do projeto que apontam para /biologia_nivelamento/.
-        if (
-          url.hostname === githubPagesHost &&
-          url.pathname.startsWith('/biologia_nivelamento/')
-        ) {
-          url.pathname = repoPrefix + url.pathname;
-          link.setAttribute('href', url.href);
-          return;
-        }
-
-        // Também corrige caminhos absolutos locais, caso o export gere links iniciados por /.
-        if (
-          !url.origin.includes(githubPagesHost) &&
-          originalHref.startsWith('/biologia_nivelamento/')
-        ) {
-          link.setAttribute('href', repoPrefix + originalHref);
-        }
-      } catch (error) {
-        console.warn('Não foi possível corrigir o link:', originalHref, error);
-      }
+    // 3. Cursor de clique nas perguntas
+    document.querySelectorAll('.callout[data-callout="question"]').forEach(q => {
+      q.style.cursor = "pointer";
     });
   });
 </script>
