@@ -8,9 +8,9 @@ tags:
   - tema/monossacarideos
   - nivel/introdutorio
 prerrequisitos:
-  - "[07_Carboidratos_Definicao_Classificacao](07_Carboidratos_Definicao_Classificacao.md)"
+  - "[[07_Carboidratos_Definicao_Classificacao]]"
 relacionados:
-  - "[09_Dissacarideos_Ligacao_Glicosidica](09_Dissacarideos_Ligacao_Glicosidica.md)"
+  - "[[09_Dissacarideos_Ligacao_Glicosidica]]"
 fontes:
   - "PDF Clase2_Unidad2, p. 9"
 ---

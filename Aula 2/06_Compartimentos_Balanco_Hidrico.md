@@ -11,9 +11,9 @@ tags:
   - tema/compartimentos
   - nivel/introdutorio
 prerrequisitos:
-  - "[04_Agua_Propriedades_Funcoes](04_Agua_Propriedades_Funcoes.md)"
+  - "[[04_Agua_Propriedades_Funcoes]]"
 relacionados:
-  - "[05_pH_Tampoes](05_pH_Tampoes.md)"
+  - "[[05_pH_Tampoes]]"
 fontes:
   - "PDF Clase2_Unidad2, p. 6"
 ---

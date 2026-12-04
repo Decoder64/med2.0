@@ -20,10 +20,10 @@ Este espaço foi criado para organizar os materiais de estudo da disciplina, div
 
 ## 📚 Aulas Disponíveis
 
-| Aula | Unidade | Tema Principal | Link de Acesso |
-| :--- | :--- | :--- | :--- |
-| **Aula 1** | Unidade I | Introdução à Biologia: Bases Moleculares e Celulares | [01_Indice_Aula1_Unidade1](Aula%201/01_Indice_Aula1_Unidade1.md) |
-| **Aula 2** | Unidade II | Bioelementos, Água e Carboidratos | [01_Indice_Aula2_Unidade2](Aula%202/01_Indice_Aula2_Unidade2.md) |
+| Aula       | Unidade    | Tema Principal                                       | Link de Acesso                      |
+| :--------- | :--------- | :--------------------------------------------------- | :---------------------------------- |
+| **Aula 1** | Unidade I  | Introdução à Biologia: Bases Moleculares e Celulares | [[Aula 1/01_Indice_Aula1_Unidade1]] |
+| **Aula 2** | Unidade II | Bioelementos, Água e Carboidratos                    | [[Aula 2/01_Indice_Aula2_Unidade2]] |
 
 *(Novas aulas serão adicionadas aqui conforme o curso avançar)*
 
@@ -32,7 +32,7 @@ Este espaço foi criado para organizar os materiais de estudo da disciplina, div
 ## 🧭 Como navegar
 
 1. **Comece pelo índice da aula:** Cada aula possui um arquivo `01_Indice_...` que serve como um "Mapa de Conteúdo" (MOC), organizando a ordem de leitura e os links rápidos.
-2. **Use os links internos:** Ao longo dos textos, você encontrará links como `[05_Procarioto_vs_Eucarioto](Aula%201/05_Procarioto_vs_Eucarioto.md)` ou `[03_Agua_Estrutura_Interacoes](Aula%202/03_Agua_Estrutura_Interacoes.md)`. Clique neles para pular diretamente para o conceito relacionado.
+2. **Use os links internos:** Ao longo dos textos, você encontrará links como `[[Aula 1/05_Procarioto_vs_Eucarioto]]` ou `[[Aula 2/03_Agua_Estrutura_Interacoes]]`. Clique neles para pular diretamente para o conceito relacionado.
 
 > [!info] Nota sobre o sistema MED
 > Este material foi estruturado seguindo os princípios do **MED (Conhecimento Conectado)**: o conteúdo é modular, os temas estão interligados e o material pode ser lido de forma linear ou explorado como uma rede de conceitos.

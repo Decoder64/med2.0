@@ -8,9 +8,9 @@ tags:
   - tema/bioelementos
   - nivel/introdutorio
 prerrequisitos:
-  - "[03_Biomoleculas_Metabolismo_Homeostase](../Aula%201/03_Biomoleculas_Metabolismo_Homeostase.md)"
+  - "[[../Aula 1/03_Biomoleculas_Metabolismo_Homeostase]]"
 relacionados:
-  - "[03_Agua_Estrutura_Interacoes](03_Agua_Estrutura_Interacoes.md)"
+  - "[[03_Agua_Estrutura_Interacoes]]"
 fontes:
   - "PDF Clase2_Unidad2, p. 2"
 ---
@@ -45,4 +45,4 @@ fontes:
 | **Orgânicas** | Baseadas em carbono: Carboidratos, Lipídios, Proteínas e Ácidos Nucleicos. |
 
 > **Frase de Blanco:** *"Não existe processo vital algum que possa ser concebido independentemente da participação direta ou indireta da água."*
-> Ver: [03_Agua_Estrutura_Interacoes](03_Agua_Estrutura_Interacoes.md)
+> Ver: [[03_Agua_Estrutura_Interacoes]]

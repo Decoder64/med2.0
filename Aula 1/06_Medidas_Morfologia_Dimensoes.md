@@ -13,10 +13,10 @@ tags:
   - tema/unidades
   - nivel/introdutorio
 prerrequisitos:
-  - "[05_Procarioto_vs_Eucarioto](05_Procarioto_vs_Eucarioto.md)"
+  - "[[05_Procarioto_vs_Eucarioto]]"
 relacionados:
-  - "[07_Ferramentas_Estudo_Celular](07_Ferramentas_Estudo_Celular.md)"
-  - "[08_Perguntas_Autoavaliacao](08_Perguntas_Autoavaliacao.md)"
+  - "[[07_Ferramentas_Estudo_Celular]]"
+  - "[[08_Perguntas_Autoavaliacao]]"
 fontes:
   - "PDF Aula1_Unidade1_Nivelação_Biologia_2027, pp. 7–8; De Robertis"
 ---
@@ -61,5 +61,5 @@ fontes:
 
 ## Conexões
 
-- Células procarióticas/eucarióticas → [](05_Procarioto_vs_Eucarioto.md#Comparação%20rápida).
-- Instrumentos → [](07_Ferramentas_Estudo_Celular.md#Microscopia%20óptica).
+- Células procarióticas/eucarióticas → [[05_Procarioto_vs_Eucarioto#Comparação rápida]].
+- Instrumentos → [[07_Ferramentas_Estudo_Celular#Microscopia óptica]].

@@ -11,11 +11,11 @@ tags:
   - tema/niveis-organizacao
   - nivel/introdutorio
 prerrequisitos:
-  - "[03_Biomoleculas_Metabolismo_Homeostase](03_Biomoleculas_Metabolismo_Homeostase.md)"
+  - "[[03_Biomoleculas_Metabolismo_Homeostase]]"
 relacionados:
-  - "[02_Conceito_Vida_Teoria_Celular](02_Conceito_Vida_Teoria_Celular.md)"
-  - "[05_Procarioto_vs_Eucarioto](05_Procarioto_vs_Eucarioto.md)"
-  - "[06_Medidas_Morfologia_Dimensoes](06_Medidas_Morfologia_Dimensoes.md)"
+  - "[[02_Conceito_Vida_Teoria_Celular]]"
+  - "[[05_Procarioto_vs_Eucarioto]]"
+  - "[[06_Medidas_Morfologia_Dimensoes]]"
 fontes:
   - "PDF Aula1_Unidade1_Nivelação_Biologia_2027, p. 5"
 ---
@@ -39,10 +39,10 @@ fontes:
 
 ## Leitura integrada
 
-- O nível **molecular** depende dos [](03_Biomoleculas_Metabolismo_Homeostase.md#Bioelementos%20primários|bioelementos%20primários).
-- O nível **celular** é onde aparecem as [](02_Conceito_Vida_Teoria_Celular.md#Os%20três%20postulados%20da%20teoria%20celular|propriedades%20da%20vida).
-- O nível **subcelular** será detalhado em [](05_Procarioto_vs_Eucarioto.md#Células%20eucarióticas|eucariotos).
-- As escalas de observação estão em [](06_Medidas_Morfologia_Dimensoes.md#Ramos%20da%20morfologia|ramos%20da%20morfologia).
+- O nível **molecular** depende dos [[03_Biomoleculas_Metabolismo_Homeostase#Bioelementos primários|bioelementos primários]].
+- O nível **celular** é onde aparecem as [[02_Conceito_Vida_Teoria_Celular#Os três postulados da teoria celular|propriedades da vida]].
+- O nível **subcelular** será detalhado em [[05_Procarioto_vs_Eucarioto#Células eucarióticas|eucariotos]].
+- As escalas de observação estão em [[06_Medidas_Morfologia_Dimensoes#Ramos da morfologia|ramos da morfologia]].
 
 > [!tip] Regra mnemônica
 > **Átomo → Molécula → Organela → Célula → Tecido → Órgão → Sistema → Organismo.**

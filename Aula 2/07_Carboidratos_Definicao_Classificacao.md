@@ -11,10 +11,10 @@ tags:
   - tema/carboidratos
   - nivel/introdutorio
 prerrequisitos:
-  - "[02_Bioelementos_Biomoleculas](02_Bioelementos_Biomoleculas.md)"
+  - "[[02_Bioelementos_Biomoleculas]]"
 relacionados:
-  - "[08_Monossacarideos_Isomeria](08_Monossacarideos_Isomeria.md)"
-  - "[10_Polissacarideos_Glicoconjugados](10_Polissacarideos_Glicoconjugados.md)"
+  - "[[08_Monossacarideos_Isomeria]]"
+  - "[[10_Polissacarideos_Glicoconjugados]]"
 fontes:
   - "PDF Clase2_Unidad2, pp. 7–8; McKee Cap. 7"
 ---
@@ -23,7 +23,7 @@ fontes:
 
 > **Fonte:** PDF Aula 2, pp. 7–8. McKee, Cap. 7.
 
-![Transição Carboidratos](../assets/aula2_transicao_carboidratos.png)
+![[../assets/aula2_transicao_carboidratos.png|Transição Carboidratos]]
 
 ## Definição Química e Papéis Biológicos
 
@@ -34,7 +34,7 @@ fontes:
 
 ## Classificação pelo Grau de Polimerização
 
-![Polimerização](../assets/aula2_polimerizacao.png)
+![[../assets/aula2_polimerizacao.png|Polimerização]]
 
 | Classe | Definição | Exemplos |
 |---|---|---|
@@ -44,4 +44,4 @@ fontes:
 | **4. Polissacarídeos (Glicanos)** | Polímeros de alto peso molecular (> 15–20 unidades). | Amido, glicogênio, celulose. |
 
 > [!info] Conexão
-> Os polissacarídeos se dividem em **Homopolissacarídeos** (um único tipo de monômero) e **Heteropolissacarídeos** (monômeros diferentes). Ver [10_Polissacarideos_Glicoconjugados](10_Polissacarideos_Glicoconjugados.md).
+> Os polissacarídeos se dividem em **Homopolissacarídeos** (um único tipo de monômero) e **Heteropolissacarídeos** (monômeros diferentes). Ver [[10_Polissacarideos_Glicoconjugados]].

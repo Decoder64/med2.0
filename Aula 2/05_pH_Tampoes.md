@@ -12,9 +12,9 @@ tags:
   - tema/tampoes
   - nivel/introdutorio
 prerrequisitos:
-  - "[03_Agua_Estrutura_Interacoes](03_Agua_Estrutura_Interacoes.md)"
+  - "[[03_Agua_Estrutura_Interacoes]]"
 relacionados:
-  - "[06_Compartimentos_Balanco_Hidrico](06_Compartimentos_Balanco_Hidrico.md)"
+  - "[[06_Compartimentos_Balanco_Hidrico]]"
 fontes:
   - "PDF Clase2_Unidad2, p. 5"
 ---
@@ -23,7 +23,7 @@ fontes:
 
 > **Fonte:** PDF Aula 2, p. 5.
 
-![Escala de pH](../assets/aula2_ph_escala.jpg)
+![[../assets/aula2_ph_escala.jpg|Escala de pH]]
 
 ## Autoionização da Água e Conceito de pH
 
@@ -33,11 +33,11 @@ fontes:
 - **Faixa fisiológica em Medicina:** O pH do sangue arterial humano é estritamente mantido entre **7,35 e 7,45** (acidemia < 7,35; alcalemia > 7,45).
 
 > [!info] Conexão
-> Lembra do [](../Aula%201/03_Biomoleculas_Metabolismo_Homeostase.md#Metabolismo%20e%20homeostase|pH%20sanguíneo) da Aula 1? Aqui vemos a base química de por que ele é crucial.
+> Lembra do [[../Aula 1/03_Biomoleculas_Metabolismo_Homeostase#Metabolismo e homeostase|pH sanguíneo]] da Aula 1? Aqui vemos a base química de por que ele é crucial.
 
 ## Sistemas Tampão (Buffer) no Corpo Humano
 
-![Tampões Pulmão e Rim](../assets/aula2_tampoes_pulmao_rim.png)
+![[../assets/aula2_tampoes_pulmao_rim.png|Tampões Pulmão e Rim]]
 
 **O que é um tampão?** Mistura de um ácido fraco e sua base conjugada que resiste a mudanças bruscas de pH (Equação de Henderson-Hasselbalch).
 

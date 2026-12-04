@@ -13,11 +13,11 @@ tags:
   - tema/eucarioto
   - nivel/introdutorio
 prerrequisitos:
-  - "[02_Conceito_Vida_Teoria_Celular](02_Conceito_Vida_Teoria_Celular.md)"
+  - "[[02_Conceito_Vida_Teoria_Celular]]"
 relacionados:
-  - "[04_Niveis_Organizacao_Biologica](04_Niveis_Organizacao_Biologica.md)"
-  - "[06_Medidas_Morfologia_Dimensoes](06_Medidas_Morfologia_Dimensoes.md)"
-  - "[07_Ferramentas_Estudo_Celular](07_Ferramentas_Estudo_Celular.md)"
+  - "[[04_Niveis_Organizacao_Biologica]]"
+  - "[[06_Medidas_Morfologia_Dimensoes]]"
+  - "[[07_Ferramentas_Estudo_Celular]]"
 fontes:
   - "PDF Aula1_Unidade1_Nivelação_Biologia_2027, p. 6; McKee Cap. 2"
 ---
@@ -26,8 +26,8 @@ fontes:
 
 > **Fonte:** PDF Aula 1, p. 6. McKee, Cap. 2.
 
-![Célula procariótica](../assets/aula1_procariotica.png)
-![Célula eucariótica](../assets/aula1_eucariotica.jpg)
+![[../assets/aula1_procariotica.png|Célula procariótica]]
+![[../assets/aula1_eucariotica.jpg|Célula eucariótica]]
 
 ## Células procarióticas
 
@@ -61,6 +61,6 @@ fontes:
 
 ## Conexões
 
-- Escala → [](06_Medidas_Morfologia_Dimensoes.md#Dimensões%20de%20referência%20em%20medicina|dimensões%20de%20referência).
-- Como observar → [](07_Ferramentas_Estudo_Celular.md#Microscopia%20eletrônica|microscopia%20eletrônica).
-- Nível celular → [](04_Niveis_Organizacao_Biologica.md#Tabela%20de%20níveis|níveis%20de%20organização).
+- Escala → [[06_Medidas_Morfologia_Dimensoes#Dimensões de referência em medicina|dimensões de referência]].
+- Como observar → [[07_Ferramentas_Estudo_Celular#Microscopia eletrônica|microscopia eletrônica]].
+- Nível celular → [[04_Niveis_Organizacao_Biologica#Tabela de níveis|níveis de organização]].

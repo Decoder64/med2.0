@@ -11,9 +11,9 @@ tags:
   - tema/agua
   - nivel/introdutorio
 prerrequisitos:
-  - "[02_Bioelementos_Biomoleculas](02_Bioelementos_Biomoleculas.md)"
+  - "[[02_Bioelementos_Biomoleculas]]"
 relacionados:
-  - "[04_Agua_Propriedades_Funcoes](04_Agua_Propriedades_Funcoes.md)"
+  - "[[04_Agua_Propriedades_Funcoes]]"
 fontes:
   - "PDF Clase2_Unidad2, p. 3; McKee Cap. 3"
 ---
@@ -22,7 +22,7 @@ fontes:
 
 > **Fonte:** PDF Aula 2, p. 3. McKee, Cap. 3.
 
-![Pontes de hidrogênio](../assets/aula2_pontes_hidrogenio.jpg)
+![[../assets/aula2_pontes_hidrogenio.jpg|Pontes de hidrogênio]]
 
 ## Geometria Tetraédrica e Natureza Dipolar
 - **Assimetria molecular (104,5°):** O oxigênio tem hibridização sp³ com dois pares de elétrons não compartilhados que comprimem o ângulo H-O-H.
@@ -32,7 +32,7 @@ fontes:
 
 ## Interações da Água com Solutos
 
-![Solvatação e Micela](../assets/aula2_solvatacao_micela.jpg)
+![[../assets/aula2_solvatacao_micela.jpg|Solvatação e Micela]]
 
 - **Substâncias hidrofílicas (polares e iônicas):** Dissolvem-se facilmente formando pontes de hidrogênio ou camadas de solvatação (ex: NaCl, glicose).
 - **Substâncias hidrofóbicas (apolares):** Não interagem com a água e tendem a se agrupar (efeito hidrofóbico) (ex: triglicerídeos).
@@ -40,4 +40,4 @@ fontes:
 - **Água livre vs. Água ligada:** 95% água livre (solvente) e 5% água ligada estruturalmente a macromoléculas.
 
 > [!info] Conexão
-> A formação de bicamadas lipídicas por moléculas anfipáticas é a base estrutural da membrana plasmática, vista em [](../Aula%201/05_Procarioto_vs_Eucarioto.md#Células%20eucarióticas).
+> A formação de bicamadas lipídicas por moléculas anfipáticas é a base estrutural da membrana plasmática, vista em [[../Aula 1/05_Procarioto_vs_Eucarioto#Células eucarióticas]].
