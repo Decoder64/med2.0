@@ -1,5 +1,5 @@
 ---
-title: "Biologia Nivelamento — Mapa Geral"
+title: Biologia Nivelamento — Mapa Geral
 aliases:
   - Biologia Nivelamento
   - Mapa Geral de Biologia
@@ -8,6 +8,8 @@ tags:
   - med/nivelamento
   - tipo/mapa-geral
   - nivel/introdutorio
+site-folder: site
+site-home: true
 ---
 
 # 🧬 Biologia Nivelamento
