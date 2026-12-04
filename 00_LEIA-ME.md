@@ -1,5 +1,5 @@
 ---
-title: Biologia Nivelamento — Mapa Geral
+title: Biologia_Nivelamento
 aliases:
   - Biologia Nivelamento
   - Mapa Geral de Biologia
